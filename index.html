@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio | Paulo Victor</title>
+    <link rel="stylesheet" href="style1.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Meu Portfólio</h1>
+        <nav>
+            <ul>
+                <li><a href="#sobre">Sobre Mim</a></li>
+                <li><a href="#projetos">Projetos</a></li>
+                <li><a href="#contato">Contato</a></li>
+                <li><button id="btn-tema">Escuro</button></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- SOBRE -->
+        <section id="sobre">
+            <h2>Sobre Paulo Victor</h2>
+            <img src="img/foto projeto.jpeg"  alt="Foto de Paulo Victor">
+            <p>
+                Olá, me chamo Paulo Victor Veras, sou estudante de Ciências Contábeis (UNINASSAU) e Tecnologia em Sistemas para
+                internet (UESPI), atualmente atuo na Secretaria de Desenvolvimento Social e Cidadania (SEDESC).
+            </p>
+        </section>
+
+        <!-- PROJETOS -->
+        <section id="projetos">
+            <h2>Meus Projetos</h2>
+
+            <div class="projetos-container">
+
+                <article class="card-projeto">
+                    <h3>Projeto 01 - Meu Portfólio</h3>
+                    <p>Site pessoal responsivo feito com HTML, CSS e JS.</p>
+                    <a href="#">Ver no GitHub</a>
+                </article>
+
+                <article class="card-projeto">
+                    <h3>Projeto 02 - Meu Portfólio React</h3>
+                    <p>Site pessoal responsivo feito com HTML, CSS e JS, integrado ao React.</p>
+                    <a href="#">Ver no GitHub</a>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- CONTATO -->
+        <section id="contato">
+            <h2>Contato</h2>
+
+            <form action="#" method="post">
+
+                <div class="campo">
+                    <label for="nome">Nome:</label>
+                    <input type="text" id="nome" required>
+                </div>
+
+                <div class="campo">
+                    <label for="email">E-mail:</label>
+                    <input type="email" id="email" required>
+                </div>
+
+                <div class="campo">
+                    <label for="msg">Mensagem:</label>
+                    <textarea id="msg"></textarea>
+                </div>
+
+                <button type="submit">Enviar Mensagem</button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>2026 - Desenvolvido por Paulo Victor</p>
+    </footer>
+
+    <script src="script1.js"></script>
+</body>
+
+</html>
